@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm currently working on: Selenium + TestNG test automation framework with Allure reports<br>I'm looking to collaborate on: Web development (MERN, PHP) and QA automation projects<br>I'm looking for help with: API testing and CI/CD for test automation<br>'m currently learning: API testing, Allure reporting and CI/CD pipelines<br>Ask me about: MERN stack, PHP, Selenium and TestNG<br>Fun fact: I once tried to push a 117 MB video to GitHub and learned Git the hard way 😄
+I'm currently working on: Selenium + TestNG test automation framework with Allure reports<br>I'm looking to collaborate on: Web development (MERN, PHP) and QA automation projects<br>I'm looking for help with: API testing and CI/CD for test automation<br>I'm currently learning: API testing, Allure reporting and CI/CD pipelines<br>Ask me about: MERN stack, PHP, Selenium and TestNG<br>Fun fact: I once tried to push a 117 MB video to GitHub and learned Git the hard way 😄
 
 
 ## 🌐 Socials:
